@@ -4,17 +4,23 @@
 
 ## What we do
 
-• Custom web development
-• Android & iOS app development
-• AI solutions & automation
-• UI/UX design
-• Product strategy & MVP development
+✔ Custom web development
+
+✔ Android & iOS app development
+
+✔ AI solutions & automation
+
+✔ UI/UX design
+
+✔ Product strategy & MVP development
 
 ## Our apps
 
-• **Unfaced**: face blur video app. Hide faces, plates & text on Android.
-• **Fillstep**: fill & sign PDF forms offline on Android.
-• **Peekback**: see deleted & edited messages on Android.
+📱 **Unfaced**: face blur video app. Hide faces, plates & text on Android.
+
+📱 **Fillstep**: fill & sign PDF forms offline on Android.
+
+📱 **Peekback**: see deleted & edited messages on Android.
 
 ## Tech we work with
 
