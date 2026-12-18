@@ -46,7 +46,9 @@ We design and build **custom web applications, mobile apps (Android & iOS) and A
 | :-- | :-- | :-: |
 | 🫥 **Unfaced** | Face blur video app. Hide faces, plates & text in your videos | `Android` |
 | 📝 **Fillstep** | Fill & sign PDF forms offline | `Android` |
-| 💬 **Peekback** | See deleted & edited messages | `Android` |
+| 💬 **Peekback** | See deleted & edited messages | [`Google Play`](https://play.google.com/store/apps/details?id=com.devcrust.peekback) |
+| 🗂️ **Dossier** | Private offline document vault & scanner | [`Google Play`](https://play.google.com/store/apps/details?id=com.letshipapps.dossier) |
+| 🎧 **Denoise** | Remove background noise from audio & video | `Android` |
 
 </div>
 
